@@ -1,0 +1,107 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: #FDF8F5;
+  --color-foreground: #2D2323;
+  --color-border: #E8D5CC;
+  --color-input: #E8D5CC;
+  --color-ring: #FF6B00;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #2D2323;
+  --color-card-border: #E8D5CC;
+
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #2D2323;
+  --color-popover-border: #E8D5CC;
+
+  --color-primary: #8B1E3F;
+  --color-primary-foreground: #FFFFFF;
+  
+  --color-secondary: #FFEDE0;
+  --color-secondary-foreground: #8B1E3F;
+
+  --color-muted: #F3EAE5;
+  --color-muted-foreground: #7A6961;
+
+  --color-accent: #FF6B00;
+  --color-accent-foreground: #FFFFFF;
+
+  --color-destructive: #D2122E;
+  --color-destructive-foreground: #FFFFFF;
+
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+}
+
+:root {
+  --background: 22 55% 98%; 
+  --foreground: 0 12% 16%; 
+  --card: 0 0% 100%;
+  --card-foreground: 0 12% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 12% 16%;
+  --primary: 342 64% 33%; /* #8B1E3F */
+  --primary-foreground: 0 0% 100%;
+  --secondary: 25 100% 94%;
+  --secondary-foreground: 342 64% 33%;
+  --muted: 22 36% 92%;
+  --muted-foreground: 22 11% 43%;
+  --accent: 25 100% 50%; /* #FF6B00 */
+  --accent-foreground: 0 0% 100%;
+  --destructive: 351 83% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 22 36% 85%;
+  --input: 22 36% 85%;
+  --ring: 25 100% 50%;
+  
+  --app-font-sans: 'Plus Jakarta Sans', sans-serif;
+  --app-font-serif: 'Playfair Display', serif;
+  --radius: 24px;
+}
+
+.dark {
+  /* Keeping light theme as default as per guidelines unless explicitly requested, just fallback variables */
+  --background: 22 55% 98%; 
+  --foreground: 0 12% 16%; 
+  --card: 0 0% 100%;
+  --card-foreground: 0 12% 16%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 12% 16%;
+  --primary: 342 64% 33%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 25 100% 94%;
+  --secondary-foreground: 342 64% 33%;
+  --muted: 22 36% 92%;
+  --muted-foreground: 22 11% 43%;
+  --accent: 25 100% 50%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 351 83% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 22 36% 85%;
+  --input: 22 36% 85%;
+  --ring: 25 100% 50%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
